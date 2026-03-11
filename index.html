@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="container">
+        <form id="filmForm">
+            <h2>Добавьте фильмы</h2>
+
+            <input type="text" name="name" placeholder="name film">
+            <input type="text" name="year" placeholder="год фильма">
+            <input type="text" name="img_preview" placeholder="ссылка картинки на фильм">
+            <input type="text" name="description" placeholder="описание">
+
+            <button type="submit">Создать фильм</button>
+
+            <p id="error" style="color:red;"></p>
+        </form>
+
+        <h1>Фильмы</h1>
+        <div class="film_cont" id="films"></div>
+    </div>
+
+    <script src="./main.js"></script>
+</body>
+</html>

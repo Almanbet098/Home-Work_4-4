@@ -1,0 +1,26 @@
+{
+  "films": [
+    {
+      "id": "82c1",
+      "title": "Острые козырьки",
+      "year": "2026",
+      "img_preview": "https://kinogo.skin/uploads/posts/2026-01/0b18641bda_1.webp",
+      "description": ""
+    },
+    {
+      "id": "153b",
+      "title": "la casa de papel",
+      "year": "2017",
+      "img_preview": "https://m.media-amazon.com/images/M/MV5BN2Q2NmZjMzQtM2ZhYS00NWM3LTg0MDktYjNkNWYzM2MyYjI5XkEyXkFqcGc@._V1_QL75_UX180_CR0,0,180,266_.jpg",
+      "description": ""
+    },
+    {
+      "id": "44f2",
+      "title": "Человек-паук: Нет пути домой",
+      "year": "2021",
+      "img_preview": "https://gamerbay.ru/wp-content/uploads/2021/08/IMG_20210823_190515_543-2.jpg",
+      "description": ""
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
